@@ -23,14 +23,42 @@ lets successive swings *gain* height instead of decaying.
 
 ## Requirements
 
-- Minecraft 1.21.1
+- Minecraft **1.21.1 exactly** — not 1.21.4, not 1.21.11. See [Version](#version) below.
 - Fabric Loader 0.19.3+
-- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric API](https://modrinth.com/mod/fabric-api) for 1.21.1
 - Java 21
 
 ## Install
 
 Drop the jar from [Releases](../../releases) into your `mods` folder alongside Fabric API.
+The mod does not care which launcher you use — any launcher that installs Fabric Loader
+for 1.21.1 works, official or third-party.
+
+**Official launcher:** run the [Fabric installer](https://fabricmc.net/use/installer),
+pick **1.21.1**, launch the `fabric-loader-1.21.1` profile once, then drop the jars into
+`%APPDATA%\.minecraft\mods`.
+
+**TLauncher / third-party launchers:** in the version list pick **1.21.1**, then the
+**Fabric** entry under it — not the newest Fabric build, which will be a different
+Minecraft version. Install and launch it once so the profile creates its folders, then
+put the jars in that profile's `mods` folder (TLauncher usually keeps this under
+`%APPDATA%\.minecraft\mods`, or the version's own folder if you enabled per-version
+directories).
+
+### Version
+
+The mod is compiled against 1.21.1 and declares `>=1.21.1 <1.21.2`, so Fabric refuses to
+load it on any other version rather than crashing halfway through startup. This is
+deliberate: the camera-roll mixin targets `GameRenderer.bobHurt`, and the jar is remapped
+against 1.21.1 names, so a mismatched version fails at runtime, not at load. If you're on
+a newer Minecraft, add a 1.21.1 Fabric profile rather than forcing the jar.
+
+### Multiplayer
+
+**The server needs this mod too.** The items are server-registered, and web shot and the
+cobweb bomb are client-to-server packets, so on a vanilla or Fabric-without-Webswing
+server you won't get the items at all. Singleplayer and LAN worlds hosted by a player who
+has the mod are fine.
 
 ## Getting powers
 
