@@ -1,6 +1,21 @@
+<div align="center">
+
 # Webswing
 
-Momentum-based web swinging for Minecraft **1.21.1** (Fabric).
+**Momentum-based web swinging for Minecraft 1.21.1**
+
+<a href="docs/showcase.mp4"><img src="docs/thumbnail.png" alt="Webswing showcase — click to watch" width="720"></a>
+
+<sub>▶ <a href="docs/showcase.mp4"><b>Watch the showcase</b></a> · 57 seconds of swinging</sub>
+
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)
+![Fabric](https://img.shields.io/badge/Loader-Fabric-DBD0B4?style=flat-square)
+![Java 21](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
+![License CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)
+
+</div>
+
+---
 
 Not a grappling hook. The rope constrains you instead of winching you in, so gravity
 turns into a pendulum, and the rope quietly shortens while you fall, which is what
