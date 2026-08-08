@@ -1,0 +1,11 @@
+{
+	"web_thwip": {
+		"category": "player",
+		"sounds": [
+			{
+				"name": "webswing:web_thwip",
+				"stream": false
+			}
+		]
+	}
+}

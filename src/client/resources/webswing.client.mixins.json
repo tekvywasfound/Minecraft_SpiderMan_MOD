@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "net.tekvywasfound.webswing.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"GameRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

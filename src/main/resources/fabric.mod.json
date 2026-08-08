@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "webswing",
+	"version": "${version}",
+	"name": "Webswing",
+	"description": "Momentum-based web swinging and web shooting.",
+	"authors": [
+		"tekvywasfound"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/webswing/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tekvywasfound.webswing.WebswingMod"
+		],
+		"client": [
+			"net.tekvywasfound.webswing.client.WebswingClient"
+		]
+	},
+	"mixins": [
+		"webswing.mixins.json",
+		{
+			"config": "webswing.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
